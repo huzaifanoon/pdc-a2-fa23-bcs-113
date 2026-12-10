@@ -1,0 +1,9 @@
+model/*.pt
+model/metrics.json
+model/classes.txt
+kout/
+__pycache__/
+*.pyc
+.kaggle/
+access_token
+kaggle.json

@@ -1,0 +1,18 @@
+{
+  "id": "__KAGGLE_USER__/pdc-a2-fa23-bcs-113-train",
+  "title": "pdc-a2-fa23-bcs-113-train",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "__KAGGLE_USER__/fa23-bcs-113-batches",
+    "__KAGGLE_USER__/fa23-bcs-113-checkpoint"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

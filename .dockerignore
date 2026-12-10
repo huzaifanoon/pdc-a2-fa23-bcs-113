@@ -1,0 +1,8 @@
+.git
+data
+kaggle
+config
+jenkins
+kout
+*.md
+split.py
