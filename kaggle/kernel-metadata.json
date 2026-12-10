@@ -1,5 +1,5 @@
 {
-  "id": "__KAGGLE_USER__/pdc-a2-fa23-bcs-113-train",
+  "id": "muhammadhuzaifa0/pdc-a2-fa23-bcs-113-train",
   "title": "pdc-a2-fa23-bcs-113-train",
   "code_file": "train.py",
   "language": "python",
@@ -10,8 +10,8 @@
   "machine_shape": "NvidiaTeslaT4",
   "dataset_sources": [
     "dansbecker/food-101",
-    "__KAGGLE_USER__/fa23-bcs-113-batches",
-    "__KAGGLE_USER__/fa23-bcs-113-checkpoint"
+    "muhammadhuzaifa0/fa23-bcs-113-batches",
+    "muhammadhuzaifa0/fa23-bcs-113-checkpoint"
   ],
   "competition_sources": [],
   "kernel_sources": []

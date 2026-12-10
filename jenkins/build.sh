@@ -6,7 +6,7 @@
 set -euo pipefail
 
 ROLL=fa23-bcs-113
-KAGGLE_USER=__KAGGLE_USER__
+KAGGLE_USER=muhammadhuzaifa0
 BATCH_DS="$KAGGLE_USER/$ROLL-batches"          # private dataset: config, split.py, batch CSVs
 CKPT_DS="$KAGGLE_USER/$ROLL-checkpoint"        # private dataset: model.pt + metrics.json
 KERNEL="$KAGGLE_USER/pdc-a2-$ROLL-train"
